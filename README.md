@@ -31,3 +31,4 @@ data/report.txt — последний отчет;
 data/history.txt — история запусков. Запускать dotnet run из папки проекта.
 
 Результат
+<img width="526" height="184" alt="image" src="https://github.com/user-attachments/assets/e1a66ace-fa57-4fcf-868b-19fc1618fbb6" />
